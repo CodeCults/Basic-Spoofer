@@ -1,55 +1,75 @@
-HWID SPOOFER - KULLANIM KILAVUZU
-================================
+HWID SPOOFER - USER GUIDE
 
-Bu yazılım Windows sistemlerinde Hardware ID (HWID) değiştirmek için geliştirilmiştir.
-Registry üzerinden donanım fingerprint'lerini değiştirir.
+This software is designed to change the Hardware ID (HWID) on Windows systems.
+It modifies hardware fingerprints through the Windows Registry.
 
-ÖNEMLİ UYARILAR
----------------
-- Bu yazılım sadece eğitim ve test amaçlıdır
-- Yönetici (Administrator) yetkileri gerektirir
-- Bazı değişikliklerin etkili olması için bilgisayarı yeniden başlatmanız gerekebilir
-- Yasadışı amaçlarla kullanımı sorumluluğu kullanıcıya aittir
+IMPORTANT WARNINGS
 
-KURULUM
--------
-1. masterspoofer.exe dosyasına çift tıklayın
-2. Yönetici yetkisi isteğini onaylayın
-3. Uygulama otomatik olarak açılacaktır
+This software is for educational and testing purposes only
 
-ÖZELLİKLER
-----------
-- MAC adresi değiştirme
-- Bilgisayar adı değiştirme
-- MachineGuid değiştirme (Windows'un benzersiz makine ID'si)
-- Product ID değiştirme
-- Installation ID değiştirme
-- Disk Serial (Registry) değiştirme
-- Hardware Fingerprint değiştirme
-- Mevcut HWID bilgilerini görüntüleme
-- Registry üzerinden kalıcı değişiklikler
+Requires Administrator privileges
 
-KULLANIM
---------
-Uygulamayı açtığınızda butonlarla tüm işlemleri yapabilirsiniz:
-- Gerçek zamanlı log görüntüleme
-- Renkli mesajlar (başarı/hata/uyarı)
-- Threading ile donmayan arayüz
+Some changes may require a system restart to take effect
 
-ÖNEMLİ NOTLAR
-------------
-- YENİDEN BAŞLATMA GEREKLİ: Registry değişikliklerinin etkili olması için bilgisayarı yeniden başlatmanız gerekir
-- MAC adresi değişikliği genellikle anında etkili olur
-- MachineGuid, Product ID gibi değişiklikler registry'de kalıcıdır
-- Fiziksel disk seri numarası değiştirilemez (donanım seviyesinde sabittir)
-- Bazı antivirüs yazılımları bu tür araçları şüpheli olarak işaretleyebilir
+The user is responsible for any illegal or unauthorized use
 
-GEREKSİNİMLER
--------------
-- Windows 10/11
-- Yönetici yetkileri
+INSTALLATION
 
-LİSANS
-------
-Bu yazılım eğitim amaçlıdır. Kullanımından doğacak sorumluluk kullanıcıya aittir.
+Double-click the masterspoofer.exe file
 
+Approve the Administrator permission prompt
+
+The application will launch automatically
+
+FEATURES
+
+Change MAC Address
+
+Change Computer Name
+
+Change MachineGuid (Windows unique machine ID)
+
+Change Product ID
+
+Change Installation ID
+
+Change Disk Serial (Registry-based)
+
+Change Hardware Fingerprint
+
+View current HWID information
+
+Persistent Registry-based modifications
+
+USAGE
+
+Inside the application, you can perform all operations through the available buttons:
+
+Real-time log display
+
+Colored messages (success/error/warning)
+
+Non-freezing interface using threading
+
+IMPORTANT NOTES
+
+RESTART REQUIRED: Most registry changes require a system restart to take effect
+
+MAC address changes usually apply instantly
+
+MachineGuid and Product ID changes are permanent in the registry
+
+Physical disk serial numbers cannot be changed (they are hardware-level fixed)
+
+Some antivirus software may flag tools like this as suspicious
+
+REQUIREMENTS
+
+Windows 10/11
+
+Administrator privileges
+
+LICENSE
+
+This software is intended for educational use only.
+The user assumes all responsibility for how it is used.
